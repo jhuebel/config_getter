@@ -12,3 +12,7 @@ Configuration files are named in the following format:
 Per device SNMP community strings and destination TFTP servers can be set within the database. If a community string or TFTP server is not set for the device, then the defaults will be used.
 
 SNMP community strings should have READ/WRITE access, since Cisco configurations are not available to READONLY SNMP connections.
+
+If you enjoy Cisco Config Getter, you can support its development:
+
+<a href="https://buymeacoffee.com/jhuebel"><img src="https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me A Coffee"></a>
